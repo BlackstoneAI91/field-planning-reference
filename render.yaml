@@ -1,0 +1,109 @@
+services:
+  - name: sinar-laundry-shift-training
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/sinar-laundry-shift-training
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: sinar-laundry-tote-label-review
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/sinar-laundry-tote-label-review
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: sinar-laundry-removable-parts-record
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/sinar-laundry-removable-parts-record
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: petpalz-purchase-translation-record
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/petpalz-purchase-translation-record
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: petpalz-reorder-snooze-checklist
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/petpalz-reorder-snooze-checklist
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: petpalz-pickup-counter-checklist
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/petpalz-pickup-counter-checklist
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: eyonic-cctv-photo-storage-brief
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/eyonic-cctv-photo-storage-brief
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: eyonic-access-meeting-closeout
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/eyonic-access-meeting-closeout
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: eyonic-queue-ticket-large-print
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/eyonic-queue-ticket-large-print
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: san-techno-meeting-material-record
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/san-techno-meeting-material-record
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: san-techno-summary-permission-record
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/san-techno-summary-permission-record
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+  - name: san-techno-collection-debrief-form
+    type: web
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: sites/san-techno-collection-debrief-form
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
